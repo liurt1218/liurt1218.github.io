@@ -19,7 +19,7 @@
     <p class="affiliation">Institute for Interdisciplinary<br>Information Sciences</p>
     <div class="current"><span class="status-dot" aria-hidden="true"></span><div>Research Intern<span>MIT Han Lab</span></div></div>
     <div class="contact"><a href="mailto:liurt23@mails.tsinghua.edu.cn">Email <span aria-hidden="true">↗</span></a><a href="https://github.com/liurt1218">GitHub <span aria-hidden="true">↗</span></a></div>
-    <nav aria-label="Sections"><a href="#about">About<span>01</span></a><a href="#research">Research & Projects<span>02</span></a><a href="#experience">Experience<span>03</span></a><a href="#education">Education & Teaching<span>04</span></a><a href="#awards">Honors & Scholarships<span>05</span></a></nav>
+    <nav aria-label="Sections"><a href="#about">About<span>01</span></a><a href="#news">News<span>02</span></a><a href="#research">Research & Projects<span>03</span></a><a href="#experience">Experience<span>04</span></a><a href="#education">Education & Teaching<span>05</span></a><a href="#awards">Honors & Scholarships<span>06</span></a></nav>
     <p class="side-note">Machine learning systems<br>Distributed training · Reinforcement learning</p>
   </aside>
   <main id="main">
@@ -31,18 +31,27 @@
       <p>My research focuses on <strong>machine learning systems</strong>: making large-model training and inference more efficient and reliable, and improving how language models learn to reason.</p>
       <div class="topics"><span>ML Systems</span><span>Distributed Training</span><span>LLM Reinforcement Learning</span></div>
     </section>
+    <section id="news">
+      <div class="section-heading"><h2>News</h2><span>RECENT UPDATES</span></div>
+      <div class="award-list">
+        <div><span class="date">Dec 2026</span><p><a href="#dopd"><strong>d-OPD</strong></a> accepted at <strong>ICLR 2027</strong>.</p></div>
+        <div><span class="date">Dec 2026</span><p>Presented <a href="#smepo"><strong>SMEPO</strong></a> at NeurIPS 2026 in Sydney, Australia.</p></div>
+        <div><span class="date">2026</span><p>Received the <a href="#awards"><strong>Wang Dazhong Scholarship</strong></a> at Tsinghua University.</p></div>
+      </div>
+    </section>
     <section id="research">
-      <div class="section-heading"><h2>Research & Projects</h2><span>SELECTED WORK / 2024–2026</span></div>
+      <div class="section-heading"><h2>Research & Projects</h2><span>SELECTED WORK / 2024–2027</span></div>
       <article class="project" id="dopd">
         <div class="project-top"><span class="project-index">01 / DIFFUSION LANGUAGE MODELS</span><span class="venue">ICLR 2027</span></div>
         <h3>d-OPD<span>Future-Aware On-Policy Distillation for Block Diffusion Language Models</span></h3>
         <p class="byline"><strong>Ruitao Liu</strong> · First author · MIT Han Lab</p>
+        <div class="concept" aria-label="Future-aware distillation corrects autoregressive teacher targets using visible future context"><div>AR teacher<span>Predict from the left prefix</span></div><b aria-hidden="true">→</b><div class="masked">Future-aware correction<span>Condition on visible future tokens</span></div><b aria-hidden="true">→</b><div>Diffusion student<span>Learn from aligned teacher targets</span></div></div>
         <p>Introduced future-aware on-policy distillation for block diffusion language models. The method corrects an autoregressive teacher's targets using visible future context within each block, aligning supervision with the information available to the diffusion student.</p>
         <p class="contribution">Improves model performance while making distillation more efficient.</p>
         <div class="project-links"><a href="https://arxiv.org/abs/2609.35362">arXiv ↗</a><a href="https://arxiv.org/pdf/2609.35362">Paper PDF ↗</a><a href="https://github.com/mit-han-lab/d-OPD">Code ↗</a></div>
       </article>
-      <article class="project featured" id="smepo">
-        <div class="project-top"><span class="project-index">02 / REINFORCEMENT LEARNING</span><span class="venue">Accepted at NeurIPS 2026</span></div>
+      <article class="project" id="smepo">
+        <div class="project-top"><span class="project-index">02 / REINFORCEMENT LEARNING</span><span class="venue">NeurIPS 2026</span></div>
         <h3>Hide to Guide<span>Learning via Semantic Masking</span></h3>
         <p class="byline"><strong>Ruitao Liu</strong> · Co-first author · MIT Han Lab</p>
         <div class="concept" aria-label="Semantic masking preserves reasoning structure while hiding reward-relevant content"><div>Expert reasoning<span>Plan + reward-relevant content</span></div><b aria-hidden="true">→</b><div class="masked">Semantic masking<span>Keep the plan · mask the answer</span></div><b aria-hidden="true">→</b><div>Policy learning<span>Reconstruct the missing steps</span></div></div>
@@ -114,7 +123,7 @@
       <div class="award-list">
         <div><span class="date">2026</span><p><strong>Wang Dazhong Scholarship</strong><span>王大中奖学金 · Comprehensive Scholarship</span></p></div>
         <div><span class="date">2026</span><p><strong>Outstanding Student</strong><span>清华大学三好学生</span></p></div>
-        <div><span class="date">Sep 2026</span><p><strong>Yao Award</strong><span>姚奖</span></p></div>
+        <div><span class="date">2026</span><p><strong>Yao Award</strong><span>姚奖</span></p></div>
         <div><span class="date">2025</span><p><strong>Outstanding Student Leader</strong><span>清华大学优秀学生干部</span></p></div>
         <div><span class="date">2025</span><p><strong>Yanbao Scholarship</strong><span>燕宝奖学金 · Comprehensive Scholarship</span></p></div>
         <div><span class="date">2024</span><p><strong>Zheng Geru Scholarship</strong><span>郑格如奖学金 · Comprehensive Scholarship</span></p></div>
